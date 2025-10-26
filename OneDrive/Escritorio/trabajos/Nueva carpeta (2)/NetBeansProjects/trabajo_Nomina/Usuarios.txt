@@ -1,0 +1,13 @@
+Roberto;1234;0;Roberto Angel;Diaz Gomez;sasasa@gmail.com
+Admin;1234;0;Provisional;Principal;Provisonal@gmail.com
+Adrian;1234;1;Adrian;Perez;Adrian@gmail.com
+Amauris;1234;0;Amauris;Provisional;Amaurisprovisonal23gmail.com
+Manuel;1234;1;Manuel;Gomez;gomezdanielr"gmail.com
+Manuel456;1234;1;Manuel;Gomez;gomezdanielr"gmail.com
+Luis;1234;1;Luis;Dollars;tieoereor2gmail.com
+Reylin;1234;1;Reylin;Pena;Reylin86@gmail.com
+Fausto;1234;0;Fausto;Martinez;Faustomartinez@gmial.com
+Jeffrey;1234;1;Jeffrey;fernandez;ElJe@gmail.com
+fmj;123;1;fausto;Martinez Jimenez;fmj@gmail.com
+Josue;1234;1;Josue;Morel;Morel@gmail.com
+roberto;1234;0;roberto;diaz;shdh

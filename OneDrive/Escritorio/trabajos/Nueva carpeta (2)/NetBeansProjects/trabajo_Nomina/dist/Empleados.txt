@@ -1,0 +1,11 @@
+1;Joel;Martinez;Hernandez;Haina;8096789000;Masculino;1;11 - 03 - 2024;10;SiCoop;200000
+2;Roberto Angel;Diaz;Gomez;Sajoma;8293189136;Masculino;5;11 - 04 - 2024;1;SiCoop;100000
+3;Amauris;Pantaleon;Fernandez;Santigo;8095456872;Masculino;3;11 - 04 - 2024;4;SiCoop;100000
+4;Rafelina;Espinal;Estrella;Pedernales;8096789010;Femenino;7;11 - 04 - 2024;1;NoCoop;50000
+5;Daniela;Perez;Checo;Bajos de Haina;8095890100;Femenino;4;11 - 04 - 2024;8;SiCoop;150000
+100;Fausto;Martinez;Torres;La Vega;8903452;Masculino;1;11 - 04 - 2024;1;NoCoop;56000
+02;Abaristo;Nunez;Caceres;El Seibo;67890345;Masculino;4;13 - 03 - 2024;7;NoCoop;35000
+03;Andrea;Torres;Brito;Samana;3434;Femenino;5;13 - 04 - 2024;01;NoCoop;60000
+12;Carlos;Jimenez;Nunez;Santiago;9999999;Masculino;7;15 - 04 - 2025;6;SiCoop;12000
+04;Pathy;Uriel;urena;Mano guayabo;444;Masculino;10;26 - 04 - 2024;10;SiCoop;300000
+89;Ruben;Anibal;Perez;Mao;9000;Masculino;8;26 - 03 - 2024;9;SiCoop;200

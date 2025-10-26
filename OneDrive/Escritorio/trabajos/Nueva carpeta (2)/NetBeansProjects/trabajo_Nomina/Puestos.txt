@@ -1,0 +1,13 @@
+6;Supervisor
+7;Economista
+1;Activididades
+2;Consultor de estrategias
+3;Analista
+4;Comprador
+5;Encargado de obra
+8;Director ejecutivo
+9;Operarios
+10;Vicepresidente
+11;nada
+01;Oficina office 365
+02;nose

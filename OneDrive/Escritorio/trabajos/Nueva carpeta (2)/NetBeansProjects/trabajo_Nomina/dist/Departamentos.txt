@@ -1,0 +1,19 @@
+9;Tecnico
+34;Ayudas
+56;asistencias
+6;Recursos Humanos
+1;Contabilidad General
+2;Auditoria
+3;Produccion
+4;Ventas
+5;Marketing
+7;Investigacion
+8;Administracion
+10;Inversiones de bolsa
+11;Nada
+12;Analista
+01;Guia de mapa
+02;Computos ayuda
+200;Diseno
+20;Ayuda
+99;Digital
